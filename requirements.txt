@@ -1,0 +1,5 @@
+streamlit>=1.38.0
+streamlit-lightweight-charts>=0.1.5
+groq>=0.13.1
+python-dotenv>=1.0.1
+pydantic>=2.7.0
